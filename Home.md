@@ -26,6 +26,8 @@ I just wanted to send a flippin' email! This library scratched that itch at the 
 
 These days I would recommend the Pony library over this one. It's just about as simple and more flexible.
 
+https://github.com/benprew/pony
+
 ## License
 
 Apache-2.0
